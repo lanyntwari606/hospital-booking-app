@@ -27,7 +27,7 @@ Create a MySQL database named `hospital_booking`, then configure `Backend/.env` 
 
 Backend environment example:
 
-```env
+````env
 PORT=8080
 JWT_SECRET=your_jwt_secret
 SESSION_SECRET=your_session_secret
@@ -49,7 +49,7 @@ Run the backend:
 cd Backend
 npm install
 npm run start
-```
+````
 
 Run the frontend:
 
@@ -75,9 +75,9 @@ The scheduling model is intended to support dynamic slot generation, conflict pr
 
 api documentaion of all endpoints in our project can be found in the docs section insed a request or at:
 
-## api documentation link 
+## api documentation link
 
- https://documenter.getpostman.com/view/42136620/2sBXirhTKEs
+https://documenter.getpostman.com/view/42136620/2sBXirhTKEs
 
 ## Contributions
 
